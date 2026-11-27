@@ -20,5 +20,9 @@
     "cleaning robot",
     "ROI"
   ],
-  "privacyPolicyUrl": "https://robotsforthat.com/privacy/"
+  "privacyPolicyUrl": "https://robotsforthat.com/privacy/",
+  "repository": "https://github.com/gussdior/robotsforthat-plugin",
+  "documentationUrl": "https://robotsforthat.com/ai/",
+  "termsOfServiceUrl": "https://robotsforthat.com/terms/",
+  "supportUrl": "https://robotsforthat.com/contact/"
 }
