@@ -1,0 +1,9 @@
+{
+  "name": "robotsforthat",
+  "version": "0.1.0",
+  "description": "Find, compare, price, fix and maintain home robots, and pick a robot for a business. Robot vacuums and mops, lawn mowers, pool cleaners, litter boxes, window robots, 3D printers, humanoids, plus restaurant, hotel and commercial cleaning robots with US dealer prices, lease cost, ROI and free quotes. Prices checked daily.",
+  "author": { "name": "robotsforthat", "url": "https://robotsforthat.com" },
+  "homepage": "https://robotsforthat.com",
+  "license": "MIT",
+  "keywords": ["robots", "robot vacuum", "shopping", "price check", "error codes", "repair", "gifts", "restaurant robot", "cleaning robot", "ROI"]
+}
